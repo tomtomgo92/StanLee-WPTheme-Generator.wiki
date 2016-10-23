@@ -1,6 +1,6 @@
 # Generator-StanLee-WPTheme
 
-http://www.docdoku.com/wp-content/uploads/2014/04/yeoman-horizontal.b2ee.gif
+![](http://www.docdoku.com/wp-content/uploads/2014/04/yeoman-horizontal.b2ee.gif)
 
 [Yeoman](http://yeoman.io/) generator for a WordPress starter theme (using [StanLee](https://github.com/tomtomgo92/StanLee)) with [Gulp](http://gulpjs.com/) and other good stuff. This will install the last version of `StanLee` and optionally a Gulp setup ready for development and production.
 
