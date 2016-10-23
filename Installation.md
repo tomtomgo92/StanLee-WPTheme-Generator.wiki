@@ -1,5 +1,7 @@
 # Generator-StanLee-WPTheme
 
+![](http://www.docdoku.com/wp-content/uploads/2014/04/yeoman-horizontal.b2ee.gif)
+
 Générateur [Yeoman](http://yeoman.io/) pour un thème de démarrage de WordPress (Utilisant [StanLee](https://github.com/tomtomgo92/StanLee)). Utilise Gulp](http://gulpjs.com/) et d'autres bonnes choses. Cela permet d'installer la dernière version de `StanLee` et optionnellement une configuration de Gulp prêt au développement et la production.
 
 
