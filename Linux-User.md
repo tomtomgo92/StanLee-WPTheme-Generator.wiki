@@ -1,12 +1,12 @@
 If you're a Linux user you may encounter the following issue while trying to download a generator :
 
-`Error: EACCES: permission denied, access '/usr/local/lib/node_modules'`
-`npm ERR!     at Error (native)`
-`npm ERR!  { [Error: EACCES: permission denied, access '/usr/local/lib/node_modules']`
-`npm ERR!   errno: -13,`
-`npm ERR!   code: 'EACCES',`
-`npm ERR!   syscall: 'access',`
-`npm ERR!   path: '/usr/local/lib/node_modules' }`
+Error: EACCES: permission denied, access '/usr/local/lib/node_modules'
+npm ERR!     at Error (native)
+npm ERR!  { [Error: EACCES: permission denied, access '/usr/local/lib/node_modules']
+npm ERR!   errno: -13,
+npm ERR!   code: 'EACCES',
+npm ERR!   syscall: 'access',
+npm ERR!   path: '/usr/local/lib/node_modules' }
 
 This issues is caused by the fact that npm is installing with wrong user permissions.
 To resolve the issue you can type
