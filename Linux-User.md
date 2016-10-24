@@ -22,7 +22,8 @@ To resolve the issue you can type
 `sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}`
 
 This will change the permissions of the sub-folders used by npm and some other tools (lib/node_modules, bin and share)
-if this doesn't work, you can do sudo chown -R $USER /usr/local
+if this doesn't work, you can do 
+`sudo chown -R $USER /usr/local`
 and it'll will work.
 
 By [Ethernum](https://github.com/ethernum)
