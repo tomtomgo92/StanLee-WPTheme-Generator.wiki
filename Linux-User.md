@@ -24,4 +24,5 @@ To resolve the issue you can type
 This will change the permissions of the sub-folders used by npm and some other tools (lib/node_modules, bin and share)
 if this doesn't work, you can do sudo chown -R $USER /usr/local
 and it'll will work.
-By 
+
+By [Ethernum](https://github.com/ethernum)
