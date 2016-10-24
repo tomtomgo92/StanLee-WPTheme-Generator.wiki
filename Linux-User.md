@@ -1,4 +1,5 @@
-![](https://www.linuxuser.co.uk/)
+![](http://www.linuxuser.co.uk/wp-content/themes/linuxuser/images/logos/dark.png)
+
 If you're a Linux user you may encounter the following issue while trying to download a generator :
 
 > Error: EACCES: permission denied, access '/usr/local/lib/node_modules'
